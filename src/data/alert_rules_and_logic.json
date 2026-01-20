@@ -1,0 +1,3706 @@
+{
+  "export_timestamp": "2026-01-18T14:58:22.335220",
+  "alert_summary": {
+    "total_alerts": 735,
+    "critical_alerts": 28,
+    "high_alerts": 86
+  },
+  "alert_rules": {
+    "IMMIGRATION_SIGNALS": {
+      "count": 566,
+      "districts": [
+        {
+          "state": "ANDHRA PRADESH",
+          "district": "ALLURI SITHARAMA RAJU",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ANDHRA PRADESH",
+          "district": "ANAKAPALLI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ANDHRA PRADESH",
+          "district": "ANANTHAPURAMU",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ANDHRA PRADESH",
+          "district": "ANNAMAYYA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ANDHRA PRADESH",
+          "district": "BAPATLA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ANDHRA PRADESH",
+          "district": "CHITTOOR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ANDHRA PRADESH",
+          "district": "CUDDAPAH",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ANDHRA PRADESH",
+          "district": "DR. B. R. AMBEDKAR KONASEEMA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ANDHRA PRADESH",
+          "district": "EAST GODAVARI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ANDHRA PRADESH",
+          "district": "ELURU",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ANDHRA PRADESH",
+          "district": "GUNTUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ANDHRA PRADESH",
+          "district": "KAKINADA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ANDHRA PRADESH",
+          "district": "KRISHNA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ANDHRA PRADESH",
+          "district": "KURNOOL",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ANDHRA PRADESH",
+          "district": "N. T. R",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ANDHRA PRADESH",
+          "district": "NANDYAL",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ANDHRA PRADESH",
+          "district": "PALNADU",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ANDHRA PRADESH",
+          "district": "PARVATHIPURAM MANYAM",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ANDHRA PRADESH",
+          "district": "PRAKASAM",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ANDHRA PRADESH",
+          "district": "SRI POTTI SRIRAMULU NELLORE",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ANDHRA PRADESH",
+          "district": "SRI SATHYA SAI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ANDHRA PRADESH",
+          "district": "SRIKAKULAM",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ANDHRA PRADESH",
+          "district": "TIRUPATI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ANDHRA PRADESH",
+          "district": "VISAKHAPATNAM",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ANDHRA PRADESH",
+          "district": "VIZIANAGARAM",
+          "migration_signal_score": 0.5
+        },
+        {
+          "state": "ANDHRA PRADESH",
+          "district": "WEST GODAVARI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ANDHRA PRADESH",
+          "district": "Y. S. R",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ASSAM",
+          "district": "BISWANATH",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ASSAM",
+          "district": "CACHAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ASSAM",
+          "district": "CHARAIDEO",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ASSAM",
+          "district": "DARRANG",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ASSAM",
+          "district": "DHEMAJI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ASSAM",
+          "district": "DIBRUGARH",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ASSAM",
+          "district": "GOALPARA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ASSAM",
+          "district": "GOLAGHAT",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ASSAM",
+          "district": "HAILAKANDI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ASSAM",
+          "district": "JORHAT",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ASSAM",
+          "district": "KAMRUP",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ASSAM",
+          "district": "KAMRUP METRO",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ASSAM",
+          "district": "KARBI ANGLONG",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ASSAM",
+          "district": "KARIMGANJ",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ASSAM",
+          "district": "NALBARI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ASSAM",
+          "district": "NORTH CACHAR HILLS",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ASSAM",
+          "district": "SONITPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ASSAM",
+          "district": "TINSUKIA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ASSAM",
+          "district": "WEST KARBI ANGLONG",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "BIHAR",
+          "district": "ARARIA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "BIHAR",
+          "district": "ARWAL",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "BIHAR",
+          "district": "AURANGABAD",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "BIHAR",
+          "district": "BANKA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "BIHAR",
+          "district": "BEGUSARAI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "BIHAR",
+          "district": "BHOJPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "BIHAR",
+          "district": "BUXAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "BIHAR",
+          "district": "DARBHANGA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "BIHAR",
+          "district": "EAST CHAMPARAN",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "BIHAR",
+          "district": "GAYA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "BIHAR",
+          "district": "GOPALGANJ",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "BIHAR",
+          "district": "JAMUI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "BIHAR",
+          "district": "JEHANABAD",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "BIHAR",
+          "district": "KAIMUR (BHABUA)",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "BIHAR",
+          "district": "KATIHAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "BIHAR",
+          "district": "KHAGARIA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "BIHAR",
+          "district": "KISHANGANJ",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "BIHAR",
+          "district": "LAKHISARAI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "BIHAR",
+          "district": "MADHEPURA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "BIHAR",
+          "district": "MUNGER",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "BIHAR",
+          "district": "MUZAFFARPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "BIHAR",
+          "district": "NALANDA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "BIHAR",
+          "district": "NAWADA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "BIHAR",
+          "district": "PATNA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "BIHAR",
+          "district": "PURNIA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "BIHAR",
+          "district": "ROHTAS",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "BIHAR",
+          "district": "SAHARSA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "BIHAR",
+          "district": "SAMASTIPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "BIHAR",
+          "district": "SARAN",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "BIHAR",
+          "district": "SHEIKHPURA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "BIHAR",
+          "district": "SHEOHAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "BIHAR",
+          "district": "SIWAN",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "BIHAR",
+          "district": "SUPAUL",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "BIHAR",
+          "district": "VAISHALI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "BIHAR",
+          "district": "WEST CHAMPARAN",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "CHANDIGARH",
+          "district": "CHANDIGARH",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "CHHATTISGARH",
+          "district": "BALOD",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "CHHATTISGARH",
+          "district": "BALODA BAZAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "CHHATTISGARH",
+          "district": "BALRAMPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "CHHATTISGARH",
+          "district": "BEMETARA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "CHHATTISGARH",
+          "district": "BIJAPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "CHHATTISGARH",
+          "district": "BILASPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "CHHATTISGARH",
+          "district": "DHAMTARI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "CHHATTISGARH",
+          "district": "GAURELA-PENDRA-MARWAHI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "CHHATTISGARH",
+          "district": "JASHPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "CHHATTISGARH",
+          "district": "KABEERDHAM",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "CHHATTISGARH",
+          "district": "KORBA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "CHHATTISGARH",
+          "district": "MAHASAMUND",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "CHHATTISGARH",
+          "district": "MOHLA-MANPUR-AMBAGARH CHOUKI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "CHHATTISGARH",
+          "district": "MUNGELI",
+          "migration_signal_score": 0.5
+        },
+        {
+          "state": "CHHATTISGARH",
+          "district": "NARAYANPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "CHHATTISGARH",
+          "district": "RAJNANDGAON",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "CHHATTISGARH",
+          "district": "SUKMA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "CHHATTISGARH",
+          "district": "SURAJPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "CHHATTISGARH",
+          "district": "SURGUJA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "DADRA AND NAGAR HAVELI",
+          "district": "DADRA AND NAGAR HAVELI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "DADRA AND NAGAR HAVELI AND DAMAN AND DIU",
+          "district": "DAMAN",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "DADRA AND NAGAR HAVELI AND DAMAN AND DIU",
+          "district": "DIU",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "DADRA AND NAGAR HAVELI AND DAMAN AND DIU",
+          "district": "DADRA AND NAGAR HAVELI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "DELHI",
+          "district": "CENTRAL DELHI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "DELHI",
+          "district": "EAST DELHI",
+          "migration_signal_score": 0.7058823529411765
+        },
+        {
+          "state": "DELHI",
+          "district": "NORTH DELHI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "DELHI",
+          "district": "NORTH EAST DELHI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "DELHI",
+          "district": "SOUTH DELHI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "DELHI",
+          "district": "SOUTH WEST DELHI",
+          "migration_signal_score": 0.6333333333333333
+        },
+        {
+          "state": "GOA",
+          "district": "NORTH GOA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "GOA",
+          "district": "SOUTH GOA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "GUJARAT",
+          "district": "AHMEDABAD",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "GUJARAT",
+          "district": "AMRELI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "GUJARAT",
+          "district": "ANAND",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "GUJARAT",
+          "district": "ARVALLI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "GUJARAT",
+          "district": "BANASKANTHA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "GUJARAT",
+          "district": "BHARUCH",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "GUJARAT",
+          "district": "BHAVNAGAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "GUJARAT",
+          "district": "BOTAD",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "GUJARAT",
+          "district": "CHHOTAUDEPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "GUJARAT",
+          "district": "DAHOD",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "GUJARAT",
+          "district": "DEVBHUMI DWARKA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "GUJARAT",
+          "district": "GANDHINAGAR",
+          "migration_signal_score": 0.9873417721518988
+        },
+        {
+          "state": "GUJARAT",
+          "district": "GIR SOMNATH",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "GUJARAT",
+          "district": "JAMNAGAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "GUJARAT",
+          "district": "JUNAGADH",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "GUJARAT",
+          "district": "KACHCHH",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "GUJARAT",
+          "district": "KHEDA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "GUJARAT",
+          "district": "MAHISAGAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "GUJARAT",
+          "district": "NARMADA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "GUJARAT",
+          "district": "NAVSARI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "GUJARAT",
+          "district": "PANCHMAHALS",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "GUJARAT",
+          "district": "PORBANDAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "GUJARAT",
+          "district": "SABARKANTHA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "GUJARAT",
+          "district": "SURENDRA NAGAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "GUJARAT",
+          "district": "TAPI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "GUJARAT",
+          "district": "THE DANGS",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "GUJARAT",
+          "district": "VADODARA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "HARYANA",
+          "district": "AMBALA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "HARYANA",
+          "district": "BHIWANI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "HARYANA",
+          "district": "FARIDABAD",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "HARYANA",
+          "district": "FATEHABAD",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "HARYANA",
+          "district": "GURGAON",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "HARYANA",
+          "district": "HISAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "HARYANA",
+          "district": "JHAJJAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "HARYANA",
+          "district": "KAITHAL",
+          "migration_signal_score": 0.5
+        },
+        {
+          "state": "HARYANA",
+          "district": "KARNAL",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "HARYANA",
+          "district": "MAHENDRAGARH",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "HARYANA",
+          "district": "MEWAT",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "HARYANA",
+          "district": "PALWAL",
+          "migration_signal_score": 0.5
+        },
+        {
+          "state": "HARYANA",
+          "district": "PANCHKULA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "HARYANA",
+          "district": "PANIPAT",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "HARYANA",
+          "district": "REWARI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "HARYANA",
+          "district": "ROHTAK",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "HARYANA",
+          "district": "SIRSA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "HARYANA",
+          "district": "SONIPAT",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "HARYANA",
+          "district": "YAMUNA NAGAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "HIMACHAL PRADESH",
+          "district": "CHAMBA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "HIMACHAL PRADESH",
+          "district": "HAMIRPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "HIMACHAL PRADESH",
+          "district": "KANGRA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "HIMACHAL PRADESH",
+          "district": "KULLU",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "HIMACHAL PRADESH",
+          "district": "SHIMLA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "HIMACHAL PRADESH",
+          "district": "SIRMAUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "HIMACHAL PRADESH",
+          "district": "SOLAN",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "JAMMU AND KASHMIR",
+          "district": "ANANTNAG",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "JAMMU AND KASHMIR",
+          "district": "BADGAM",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "JAMMU AND KASHMIR",
+          "district": "BANDIPORE",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "JAMMU AND KASHMIR",
+          "district": "BARAMULA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "JAMMU AND KASHMIR",
+          "district": "BUDGAM",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "JAMMU AND KASHMIR",
+          "district": "DODA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "JAMMU AND KASHMIR",
+          "district": "GANDERBAL",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "JAMMU AND KASHMIR",
+          "district": "JAMMU",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "JAMMU AND KASHMIR",
+          "district": "KATHUA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "JAMMU AND KASHMIR",
+          "district": "KUPWARA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "JAMMU AND KASHMIR",
+          "district": "PULWAMA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "JAMMU AND KASHMIR",
+          "district": "RAMBAN",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "JAMMU AND KASHMIR",
+          "district": "REASI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "JAMMU AND KASHMIR",
+          "district": "SAMBA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "JAMMU AND KASHMIR",
+          "district": "SRINAGAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "JAMMU AND KASHMIR",
+          "district": "KISHTWAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "JHARKHAND",
+          "district": "BOKARO",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "JHARKHAND",
+          "district": "CHATRA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "JHARKHAND",
+          "district": "DHANBAD",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "JHARKHAND",
+          "district": "DUMKA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "JHARKHAND",
+          "district": "EAST SINGHBHUM",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "JHARKHAND",
+          "district": "GARHWA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "JHARKHAND",
+          "district": "GIRIDIH",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "JHARKHAND",
+          "district": "GODDA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "JHARKHAND",
+          "district": "GUMLA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "JHARKHAND",
+          "district": "JAMTARA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "JHARKHAND",
+          "district": "KODERMA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "JHARKHAND",
+          "district": "LATEHAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "JHARKHAND",
+          "district": "PALAMU",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "JHARKHAND",
+          "district": "RANCHI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "JHARKHAND",
+          "district": "SAHEBGANJ",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "JHARKHAND",
+          "district": "WEST SINGHBHUM",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KARNATAKA",
+          "district": "BAGALKOT",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KARNATAKA",
+          "district": "BALLARI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KARNATAKA",
+          "district": "BANGALORE",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KARNATAKA",
+          "district": "BANGALORE RURAL",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KARNATAKA",
+          "district": "BELAGAVI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KARNATAKA",
+          "district": "BIDAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KARNATAKA",
+          "district": "BIJAPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KARNATAKA",
+          "district": "CHIKKABALLAPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KARNATAKA",
+          "district": "CHITRADURGA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KARNATAKA",
+          "district": "DAKSHINA KANNADA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KARNATAKA",
+          "district": "DAVANGERE",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KARNATAKA",
+          "district": "DHARWAD",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KARNATAKA",
+          "district": "GULBARGA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KARNATAKA",
+          "district": "HASSAN",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KARNATAKA",
+          "district": "HAVERI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KARNATAKA",
+          "district": "KALABURAGI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KARNATAKA",
+          "district": "KOLAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KARNATAKA",
+          "district": "KOPPAL",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KARNATAKA",
+          "district": "MANDYA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KARNATAKA",
+          "district": "MYSORE",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KARNATAKA",
+          "district": "MYSURU",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KARNATAKA",
+          "district": "RAICHUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KARNATAKA",
+          "district": "RAMANAGAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KARNATAKA",
+          "district": "SHIVAMOGGA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KARNATAKA",
+          "district": "TUMAKURU",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KARNATAKA",
+          "district": "UDUPI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KARNATAKA",
+          "district": "UTTARA KANNADA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KARNATAKA",
+          "district": "VIJAYANAGARA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KARNATAKA",
+          "district": "VIJAYAPURA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KERALA",
+          "district": "ALAPPUZHA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KERALA",
+          "district": "ERNAKULAM",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KERALA",
+          "district": "IDUKKI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KERALA",
+          "district": "KANNUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KERALA",
+          "district": "KASARAGOD",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KERALA",
+          "district": "KOLLAM",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KERALA",
+          "district": "KOTTAYAM",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KERALA",
+          "district": "KOZHIKODE",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KERALA",
+          "district": "MALAPPURAM",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KERALA",
+          "district": "PALAKKAD",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KERALA",
+          "district": "PATHANAMTHITTA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KERALA",
+          "district": "THIRUVANANTHAPURAM",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KERALA",
+          "district": "THRISSUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "KERALA",
+          "district": "WAYANAD",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "LADAKH",
+          "district": "KARGIL",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "LADAKH",
+          "district": "LEH",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "AGAR MALWA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "ALIRAJPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "ANUPPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "ASHOK NAGAR",
+          "migration_signal_score": 0.4423076923076923
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "BALAGHAT",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "BARWANI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "BETUL",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "BHOPAL",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "BURHANPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "CHHATARPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "CHHINDWARA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "DAMOH",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "DATIA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "DEWAS",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "DINDORI",
+          "migration_signal_score": 0.5
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "EAST NIMAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "GWALIOR",
+          "migration_signal_score": 0.8022598870056498
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "HARDA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "INDORE",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "JABALPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "JHABUA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "KATNI",
+          "migration_signal_score": 0.30303030303030304
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "KHANDWA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "MAIHAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "MANDLA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "MANDSAUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "MORENA",
+          "migration_signal_score": 0.47619047619047616
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "NARMADAPURAM",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "NARSINGHPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "NEEMUCH",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "NIWARI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "PANNA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "RAISEN",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "RAJGARH",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "RATLAM",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "REWA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "SAGAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "SATNA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "SEHORE",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "SEONI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "SHAHDOL",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "SHAJAPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "SHEOPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "SHIVPURI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "SIDHI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "SINGRAULI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "TIKAMGARH",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "UJJAIN",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "UMARIA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "WEST NIMAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "AHMADNAGAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "AKOLA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "AMRAVATI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "BEED",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "BULDHANA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "CHANDRAPUR",
+          "migration_signal_score": 0.8333333333333334
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "CHATRAPATI SAMBHAJI NAGAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "CHHATRAPATI SAMBHAJINAGAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "DHULE",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "GADCHIROLI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "GONDIYA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "HINGOLI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "JALGAON",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "JALNA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "KOLHAPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "LATUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "MUMBAI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "MUMBAI CITY",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "MUMBAI SUBURBAN",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "NAGPUR",
+          "migration_signal_score": 0.66
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "NANDED",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "NANDURBAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "NASHIK",
+          "migration_signal_score": 0.8085106382978723
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "PALGHAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "PUNE",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "RAIGAD",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "RAIGARH",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "RATNAGIRI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "SANGLI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "SATARA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "SINDHUDURG",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "SOLAPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "THANE",
+          "migration_signal_score": 0.3592814371257485
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "YAVATMAL",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MANIPUR",
+          "district": "CHURACHANDPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MANIPUR",
+          "district": "SENAPATI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MANIPUR",
+          "district": "UKHRUL",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MEGHALAYA",
+          "district": "EAST GARO HILLS",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MEGHALAYA",
+          "district": "EAST JAINTIA HILLS",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MEGHALAYA",
+          "district": "EAST KHASI HILLS",
+          "migration_signal_score": 0.41818181818181815
+        },
+        {
+          "state": "MEGHALAYA",
+          "district": "NORTH GARO HILLS",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MEGHALAYA",
+          "district": "RI BHOI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MEGHALAYA",
+          "district": "SOUTH WEST GARO HILLS",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MEGHALAYA",
+          "district": "SOUTH WEST KHASI HILLS",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MEGHALAYA",
+          "district": "WEST GARO HILLS",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MEGHALAYA",
+          "district": "EASTERN WEST KHASI HILLS",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MIZORAM",
+          "district": "AIZAWL",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MIZORAM",
+          "district": "CHAMPHAI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "MIZORAM",
+          "district": "LUNGLEI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "NAGALAND",
+          "district": "DIMAPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "NAGALAND",
+          "district": "KIPHIRE",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "NAGALAND",
+          "district": "MOKOKCHUNG",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "NAGALAND",
+          "district": "MON",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ODISHA",
+          "district": "ANGUL",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ODISHA",
+          "district": "BALANGIR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ODISHA",
+          "district": "BALESWAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ODISHA",
+          "district": "BARGARH",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ODISHA",
+          "district": "BHADRAK",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ODISHA",
+          "district": "BOUDH",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ODISHA",
+          "district": "CUTTACK",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ODISHA",
+          "district": "DEBAGARH",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ODISHA",
+          "district": "DHENKANAL",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ODISHA",
+          "district": "GAJAPATI",
+          "migration_signal_score": 0.75
+        },
+        {
+          "state": "ODISHA",
+          "district": "GANJAM",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ODISHA",
+          "district": "JAGATSINGHAPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ODISHA",
+          "district": "KALAHANDI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ODISHA",
+          "district": "KENDUJHAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ODISHA",
+          "district": "KHORDA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ODISHA",
+          "district": "KORAPUT",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ODISHA",
+          "district": "MALKANGIRI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ODISHA",
+          "district": "NABARANGAPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ODISHA",
+          "district": "RAYAGADA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ODISHA",
+          "district": "SONAPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "ODISHA",
+          "district": "SUNDERGARH",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "PUDUCHERRY",
+          "district": "KARAIKAL",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "PUDUCHERRY",
+          "district": "PUDUCHERRY",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "PUNJAB",
+          "district": "AMRITSAR",
+          "migration_signal_score": 0.875
+        },
+        {
+          "state": "PUNJAB",
+          "district": "BARNALA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "PUNJAB",
+          "district": "BATHINDA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "PUNJAB",
+          "district": "FARIDKOT",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "PUNJAB",
+          "district": "FATEHGARH SAHIB",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "PUNJAB",
+          "district": "FAZILKA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "PUNJAB",
+          "district": "FEROZEPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "PUNJAB",
+          "district": "HOSHIARPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "PUNJAB",
+          "district": "JALANDHAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "PUNJAB",
+          "district": "KAPURTHALA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "PUNJAB",
+          "district": "MALERKOTLA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "PUNJAB",
+          "district": "MANSA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "PUNJAB",
+          "district": "PATHANKOT",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "PUNJAB",
+          "district": "PATIALA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "PUNJAB",
+          "district": "RUPNAGAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "PUNJAB",
+          "district": "SAS NAGAR (MOHALI)",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "PUNJAB",
+          "district": "SHAHEED BHAGAT SINGH NAGAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "PUNJAB",
+          "district": "SRI MUKTSAR SAHIB",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "PUNJAB",
+          "district": "TARN TARAN",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "RAJASTHAN",
+          "district": "AJMER",
+          "migration_signal_score": 0.9473684210526315
+        },
+        {
+          "state": "RAJASTHAN",
+          "district": "ALWAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "RAJASTHAN",
+          "district": "BANSWARA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "RAJASTHAN",
+          "district": "BARMER",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "RAJASTHAN",
+          "district": "BHARATPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "RAJASTHAN",
+          "district": "BHILWARA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "RAJASTHAN",
+          "district": "BIKANER",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "RAJASTHAN",
+          "district": "BUNDI",
+          "migration_signal_score": 0.7027027027027027
+        },
+        {
+          "state": "RAJASTHAN",
+          "district": "CHITTORGARH",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "RAJASTHAN",
+          "district": "CHURU",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "RAJASTHAN",
+          "district": "DAUSA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "RAJASTHAN",
+          "district": "DHOLPUR",
+          "migration_signal_score": 0.6153846153846154
+        },
+        {
+          "state": "RAJASTHAN",
+          "district": "DUNGARPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "RAJASTHAN",
+          "district": "GANGANAGAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "RAJASTHAN",
+          "district": "HANUMANGARH",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "RAJASTHAN",
+          "district": "JAIPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "RAJASTHAN",
+          "district": "JAISALMER",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "RAJASTHAN",
+          "district": "JALOR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "RAJASTHAN",
+          "district": "JHALAWAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "RAJASTHAN",
+          "district": "JHUNJHUNUN",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "RAJASTHAN",
+          "district": "JODHPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "RAJASTHAN",
+          "district": "KARAULI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "RAJASTHAN",
+          "district": "KOTA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "RAJASTHAN",
+          "district": "NAGAUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "RAJASTHAN",
+          "district": "PALI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "RAJASTHAN",
+          "district": "PRATAPGARH",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "RAJASTHAN",
+          "district": "RAJSAMAND",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "RAJASTHAN",
+          "district": "SAWAI MADHOPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "RAJASTHAN",
+          "district": "SIKAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "RAJASTHAN",
+          "district": "SIROHI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "RAJASTHAN",
+          "district": "TONK",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "RAJASTHAN",
+          "district": "UDAIPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "SIKKIM",
+          "district": "EAST SIKKIM",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "SIKKIM",
+          "district": "WEST",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "SIKKIM",
+          "district": "WEST SIKKIM",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "SIKKIM",
+          "district": "MANGAN",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TAMIL NADU",
+          "district": "ARIYALUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TAMIL NADU",
+          "district": "CHENGALPATTU",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TAMIL NADU",
+          "district": "CHENNAI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TAMIL NADU",
+          "district": "COIMBATORE",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TAMIL NADU",
+          "district": "CUDDALORE",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TAMIL NADU",
+          "district": "DHARMAPURI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TAMIL NADU",
+          "district": "DINDIGUL",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TAMIL NADU",
+          "district": "ERODE",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TAMIL NADU",
+          "district": "KALLAKURICHI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TAMIL NADU",
+          "district": "KARUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TAMIL NADU",
+          "district": "KRISHNAGIRI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TAMIL NADU",
+          "district": "NAMAKKAL",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TAMIL NADU",
+          "district": "PUDUKKOTTAI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TAMIL NADU",
+          "district": "RAMANATHAPURAM",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TAMIL NADU",
+          "district": "SALEM",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TAMIL NADU",
+          "district": "SIVAGANGA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TAMIL NADU",
+          "district": "THANJAVUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TAMIL NADU",
+          "district": "TIRUCHIRAPPALLI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TAMIL NADU",
+          "district": "TIRUPPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TAMIL NADU",
+          "district": "TIRUVALLUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TAMIL NADU",
+          "district": "TIRUVANNAMALAI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TAMIL NADU",
+          "district": "VELLORE",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TAMIL NADU",
+          "district": "VILLUPURAM",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TAMIL NADU",
+          "district": "VIRUDHUNAGAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TELANGANA",
+          "district": "ADILABAD",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TELANGANA",
+          "district": "BHADRADRI KOTHAGUDEM",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TELANGANA",
+          "district": "HYDERABAD",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TELANGANA",
+          "district": "JOGULAMBA GADWAL",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TELANGANA",
+          "district": "K.V. RANGAREDDY",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TELANGANA",
+          "district": "KAMAREDDY",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TELANGANA",
+          "district": "KARIMNAGAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TELANGANA",
+          "district": "KHAMMAM",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TELANGANA",
+          "district": "MAHABUBNAGAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TELANGANA",
+          "district": "MEDCHAL-MALKAJGIRI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TELANGANA",
+          "district": "NAGARKURNOOL",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TELANGANA",
+          "district": "NALGONDA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TELANGANA",
+          "district": "NIZAMABAD",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TELANGANA",
+          "district": "RAJANNA SIRCILLA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TELANGANA",
+          "district": "SANGAREDDY",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TELANGANA",
+          "district": "SIDDIPET",
+          "migration_signal_score": 0.5
+        },
+        {
+          "state": "TELANGANA",
+          "district": "VIKARABAD",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TELANGANA",
+          "district": "WARANGAL URBAN",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TRIPURA",
+          "district": "DHALAI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TRIPURA",
+          "district": "KHOWAI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TRIPURA",
+          "district": "NORTH TRIPURA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TRIPURA",
+          "district": "SEPAHIJALA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TRIPURA",
+          "district": "SOUTH TRIPURA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TRIPURA",
+          "district": "UNAKOTI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "TRIPURA",
+          "district": "WEST TRIPURA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "AGRA",
+          "migration_signal_score": 0.9924812030075187
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "ALLAHABAD",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "AMBEDKAR NAGAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "AMETHI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "AMROHA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "AURAIYA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "AZAMGARH",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "BAGHPAT",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "BALLIA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "BALRAMPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "BANDA",
+          "migration_signal_score": 0.3333333333333333
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "BARA BANKI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "BAREILLY",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "BASTI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "BIJNOR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "BUDAUN",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "CHANDAULI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "CHITRAKOOT",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "DEORIA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "ETAH",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "ETAWAH",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "FAIZABAD",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "FARRUKHABAD",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "FATEHPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "GHAZIPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "GONDA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "HAMIRPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "HAPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "HARDOI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "HATHRAS",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "JALAUN",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "JHANSI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "KANNAUJ",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "KANPUR DEHAT",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "KASGANJ",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "KAUSHAMBI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "KHERI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "KUSHINAGAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "LALITPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "MAHOBA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "MAINPURI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "MAU",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "MEERUT",
+          "migration_signal_score": 0.7428571428571429
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "MIRZAPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "PILIBHIT",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "PRATAPGARH",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "PRAYAGRAJ",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "RAE BARELI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "RAMPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "SAMBHAL",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "SANT KABIR NAGAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "SANT RAVIDAS NAGAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "SHAHJAHANPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "SHAMLI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "SHRAWASTI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "SIDDHARTHNAGAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "SITAPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "SULTANPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "VARANASI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTARAKHAND",
+          "district": "BAGESHWAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTARAKHAND",
+          "district": "CHAMOLI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTARAKHAND",
+          "district": "CHAMPAWAT",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTARAKHAND",
+          "district": "PAURI GARHWAL",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTARAKHAND",
+          "district": "PITHORAGARH",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTARAKHAND",
+          "district": "TEHRI GARHWAL",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "UTTARAKHAND",
+          "district": "UDHAM SINGH NAGAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "WEST BENGAL",
+          "district": "ALIPURDUAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "WEST BENGAL",
+          "district": "BANKURA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "WEST BENGAL",
+          "district": "BARDDHAMAN",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "WEST BENGAL",
+          "district": "BIRBHUM",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "WEST BENGAL",
+          "district": "COOCH BEHAR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "WEST BENGAL",
+          "district": "DAKSHIN DINAJPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "WEST BENGAL",
+          "district": "DARJEELING",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "WEST BENGAL",
+          "district": "HOOGHLY",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "WEST BENGAL",
+          "district": "HOWRAH",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "WEST BENGAL",
+          "district": "JALPAIGURI",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "WEST BENGAL",
+          "district": "JHARGRAM",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "WEST BENGAL",
+          "district": "KALIMPONG",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "WEST BENGAL",
+          "district": "KOLKATA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "WEST BENGAL",
+          "district": "MALDA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "WEST BENGAL",
+          "district": "MURSHIDABAD",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "WEST BENGAL",
+          "district": "NADIA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "WEST BENGAL",
+          "district": "NORTH 24 PARGANAS",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "WEST BENGAL",
+          "district": "PASCHIM BARDHAMAN",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "WEST BENGAL",
+          "district": "PASCHIM MEDINIPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "WEST BENGAL",
+          "district": "PURBA BARDHAMAN",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "WEST BENGAL",
+          "district": "PURBA MEDINIPUR",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "WEST BENGAL",
+          "district": "PURULIYA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "WEST BENGAL",
+          "district": "SOUTH 24 PARGANAS",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "WEST BENGAL",
+          "district": "BARDHAMAN",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "WEST BENGAL",
+          "district": "DARJILING",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "WEST BENGAL",
+          "district": "HAORA",
+          "migration_signal_score": 1.0
+        },
+        {
+          "state": "WEST BENGAL",
+          "district": "PURULIA",
+          "migration_signal_score": 1.0
+        }
+      ],
+      "threshold": 0.3,
+      "severity": "MEDIUM"
+    },
+    "EMIGRATION_SIGNALS": {
+      "count": 55,
+      "districts": [
+        {
+          "state": "ASSAM",
+          "district": "DHUBRI",
+          "migration_signal_score": -0.9797979797979798
+        },
+        {
+          "state": "ASSAM",
+          "district": "HOJAI",
+          "migration_signal_score": -0.9523809523809523
+        },
+        {
+          "state": "ASSAM",
+          "district": "KOKRAJHAR",
+          "migration_signal_score": -0.9876543209876543
+        },
+        {
+          "state": "ASSAM",
+          "district": "MARIGAON",
+          "migration_signal_score": -0.9105691056910569
+        },
+        {
+          "state": "ASSAM",
+          "district": "NAGAON",
+          "migration_signal_score": -0.30434782608695654
+        },
+        {
+          "state": "ASSAM",
+          "district": "UDALGURI",
+          "migration_signal_score": -0.6857142857142857
+        },
+        {
+          "state": "ASSAM",
+          "district": "DIMA HASAO",
+          "migration_signal_score": -0.6666666666666666
+        },
+        {
+          "state": "BIHAR",
+          "district": "BHAGALPUR",
+          "migration_signal_score": -0.6842105263157895
+        },
+        {
+          "state": "BIHAR",
+          "district": "MADHUBANI",
+          "migration_signal_score": -0.44
+        },
+        {
+          "state": "BIHAR",
+          "district": "SITAMARHI",
+          "migration_signal_score": -0.9078947368421053
+        },
+        {
+          "state": "CHHATTISGARH",
+          "district": "RAIPUR",
+          "migration_signal_score": -0.7551020408163265
+        },
+        {
+          "state": "CHHATTISGARH",
+          "district": "SARANGARH-BILAIGARH",
+          "migration_signal_score": -0.75
+        },
+        {
+          "state": "DELHI",
+          "district": "SHAHDARA",
+          "migration_signal_score": -0.4666666666666667
+        },
+        {
+          "state": "DELHI",
+          "district": "WEST DELHI",
+          "migration_signal_score": -0.7
+        },
+        {
+          "state": "DELHI",
+          "district": "SOUTH EAST DELHI",
+          "migration_signal_score": -0.5
+        },
+        {
+          "state": "GUJARAT",
+          "district": "DOHAD",
+          "migration_signal_score": -0.9761904761904762
+        },
+        {
+          "state": "GUJARAT",
+          "district": "MORBI",
+          "migration_signal_score": -0.71
+        },
+        {
+          "state": "GUJARAT",
+          "district": "RAJKOT",
+          "migration_signal_score": -0.48068669527896996
+        },
+        {
+          "state": "GUJARAT",
+          "district": "SURAT",
+          "migration_signal_score": -0.48936170212765956
+        },
+        {
+          "state": "GUJARAT",
+          "district": "VALSAD",
+          "migration_signal_score": -0.5196078431372549
+        },
+        {
+          "state": "JAMMU AND KASHMIR",
+          "district": "PUNCH",
+          "migration_signal_score": -0.3333333333333333
+        },
+        {
+          "state": "JHARKHAND",
+          "district": "DEOGHAR",
+          "migration_signal_score": -0.3157894736842105
+        },
+        {
+          "state": "KARNATAKA",
+          "district": "YADGIR",
+          "migration_signal_score": -0.6666666666666666
+        },
+        {
+          "state": "KARNATAKA",
+          "district": "BENGALURU SOUTH",
+          "migration_signal_score": -0.3333333333333333
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "GUNA",
+          "migration_signal_score": -0.36363636363636365
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "VIDISHA",
+          "migration_signal_score": -0.4318181818181818
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "PANDHURNA",
+          "migration_signal_score": -0.5
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "AURANGABAD",
+          "migration_signal_score": -0.8217821782178217
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "PARBHANI",
+          "migration_signal_score": -0.7105263157894737
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "NANDURBAR *",
+          "migration_signal_score": -0.5
+        },
+        {
+          "state": "MANIPUR",
+          "district": "KAKCHING",
+          "migration_signal_score": -0.5
+        },
+        {
+          "state": "MEGHALAYA",
+          "district": "WEST JAINTIA HILLS",
+          "migration_signal_score": -0.958041958041958
+        },
+        {
+          "state": "MEGHALAYA",
+          "district": "WEST KHASI HILLS",
+          "migration_signal_score": -0.8081264108352144
+        },
+        {
+          "state": "MIZORAM",
+          "district": "SAITUAL",
+          "migration_signal_score": -0.5
+        },
+        {
+          "state": "NAGALAND",
+          "district": "LONGLENG",
+          "migration_signal_score": -0.875
+        },
+        {
+          "state": "NAGALAND",
+          "district": "MELURI",
+          "migration_signal_score": -0.5
+        },
+        {
+          "state": "NAGALAND",
+          "district": "NOKLAK",
+          "migration_signal_score": -0.8333333333333334
+        },
+        {
+          "state": "NAGALAND",
+          "district": "SHAMATOR",
+          "migration_signal_score": -0.9
+        },
+        {
+          "state": "NAGALAND",
+          "district": "TSEMINYU",
+          "migration_signal_score": -0.75
+        },
+        {
+          "state": "RAJASTHAN",
+          "district": "CHITTAURGARH",
+          "migration_signal_score": -0.5
+        },
+        {
+          "state": "TELANGANA",
+          "district": "MEDCHAL\u2212MALKAJGIRI",
+          "migration_signal_score": -0.6666666666666666
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "ALIGARH",
+          "migration_signal_score": -0.5777777777777777
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "FIROZABAD",
+          "migration_signal_score": -0.7272727272727273
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "GAUTAM BUDDHA NAGAR",
+          "migration_signal_score": -0.5508021390374331
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "JAUNPUR",
+          "migration_signal_score": -0.7115384615384616
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "KANPUR NAGAR",
+          "migration_signal_score": -0.5425101214574899
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "MAHARAJGANJ",
+          "migration_signal_score": -0.4166666666666667
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "MATHURA",
+          "migration_signal_score": -0.8372093023255814
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "MORADABAD",
+          "migration_signal_score": -0.5555555555555556
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "SAHARANPUR",
+          "migration_signal_score": -0.6097560975609756
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "UNNAO",
+          "migration_signal_score": -0.6176470588235294
+        },
+        {
+          "state": "UTTARAKHAND",
+          "district": "DEHRADUN",
+          "migration_signal_score": -0.5263157894736842
+        },
+        {
+          "state": "UTTARAKHAND",
+          "district": "HARIDWAR",
+          "migration_signal_score": -0.896551724137931
+        },
+        {
+          "state": "UTTARAKHAND",
+          "district": "NAINITAL",
+          "migration_signal_score": -0.819672131147541
+        },
+        {
+          "state": "WEST BENGAL",
+          "district": "NORTH TWENTY FOUR PARGANAS",
+          "migration_signal_score": -0.6666666666666666
+        }
+      ],
+      "threshold": -0.3,
+      "severity": "MEDIUM"
+    },
+    "CRITICAL_URBAN_PRESSURE": {
+      "count": 28,
+      "districts": [
+        {
+          "state": "ANDHRA PRADESH",
+          "district": "SRI POTTI SRIRAMULU NELLORE",
+          "urban_pressure_score": 5.06025148509591
+        },
+        {
+          "state": "ANDHRA PRADESH",
+          "district": "TIRUPATI",
+          "urban_pressure_score": 4.543203094948157
+        },
+        {
+          "state": "BIHAR",
+          "district": "SITAMARHI",
+          "urban_pressure_score": 4.483410134754841
+        },
+        {
+          "state": "CHHATTISGARH",
+          "district": "BIJAPUR",
+          "urban_pressure_score": 6.34865858782727
+        },
+        {
+          "state": "HARYANA",
+          "district": "FARIDABAD",
+          "urban_pressure_score": 4.603959165666501
+        },
+        {
+          "state": "HARYANA",
+          "district": "GURGAON",
+          "urban_pressure_score": 3.7391292447199644
+        },
+        {
+          "state": "HIMACHAL PRADESH",
+          "district": "KULLU",
+          "urban_pressure_score": 4.077171010371647
+        },
+        {
+          "state": "JAMMU AND KASHMIR",
+          "district": "SRINAGAR",
+          "urban_pressure_score": 4.137767913626268
+        },
+        {
+          "state": "JHARKHAND",
+          "district": "RANCHI",
+          "urban_pressure_score": 3.9856646728459086
+        },
+        {
+          "state": "KARNATAKA",
+          "district": "BENGALURU",
+          "urban_pressure_score": 7.22313825726432
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "GWALIOR",
+          "urban_pressure_score": 3.8218158414059493
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "MUMBAI SUBURBAN",
+          "urban_pressure_score": 3.895838092545489
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "PUNE",
+          "urban_pressure_score": 4.53824852167448
+        },
+        {
+          "state": "MAHARASHTRA",
+          "district": "THANE",
+          "urban_pressure_score": 4.247283816205779
+        },
+        {
+          "state": "ODISHA",
+          "district": "KHORDA",
+          "urban_pressure_score": 4.728630374019781
+        },
+        {
+          "state": "PUNJAB",
+          "district": "KAPURTHALA",
+          "urban_pressure_score": 3.987156216795326
+        },
+        {
+          "state": "PUNJAB",
+          "district": "LUDHIANA",
+          "urban_pressure_score": 4.6653975122248665
+        },
+        {
+          "state": "RAJASTHAN",
+          "district": "JAIPUR",
+          "urban_pressure_score": 3.964549785374246
+        },
+        {
+          "state": "RAJASTHAN",
+          "district": "JODHPUR",
+          "urban_pressure_score": 4.375153543245784
+        },
+        {
+          "state": "TAMIL NADU",
+          "district": "CHENNAI",
+          "urban_pressure_score": 4.30528687790351
+        },
+        {
+          "state": "TAMIL NADU",
+          "district": "SALEM",
+          "urban_pressure_score": 4.250991452060786
+        },
+        {
+          "state": "TELANGANA",
+          "district": "HYDERABAD",
+          "urban_pressure_score": 6.559031593204918
+        },
+        {
+          "state": "TELANGANA",
+          "district": "K.V. RANGAREDDY",
+          "urban_pressure_score": 3.966561161357803
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "AGRA",
+          "urban_pressure_score": 3.709479563035949
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "BAHRAICH",
+          "urban_pressure_score": 4.310977642637423
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "KANPUR NAGAR",
+          "urban_pressure_score": 3.5161322920983915
+        },
+        {
+          "state": "UTTARAKHAND",
+          "district": "DEHRADUN",
+          "urban_pressure_score": 3.92807506729574
+        },
+        {
+          "state": "WEST BENGAL",
+          "district": "NORTH 24 PARGANAS",
+          "urban_pressure_score": 5.028261667690145
+        }
+      ],
+      "threshold": 3.5,
+      "severity": "CRITICAL"
+    },
+    "HIGH_URBAN_PRESSURE": {
+      "count": 66,
+      "districts": [
+        {
+          "state": "ANDHRA PRADESH",
+          "district": "ANNAMAYYA",
+          "urban_pressure_score": 3.2205700223435048
+        },
+        {
+          "state": "ARUNACHAL PRADESH",
+          "district": "CHANGLANG",
+          "urban_pressure_score": 2.7772130017565404
+        },
+        {
+          "state": "ARUNACHAL PRADESH",
+          "district": "UPPER SUBANSIRI",
+          "urban_pressure_score": 2.658271894559884
+        },
+        {
+          "state": "ARUNACHAL PRADESH",
+          "district": "EAST KAMENG",
+          "urban_pressure_score": 2.8894759139799304
+        },
+        {
+          "state": "ARUNACHAL PRADESH",
+          "district": "KURUNG KUMEY",
+          "urban_pressure_score": 2.658271894559884
+        },
+        {
+          "state": "ASSAM",
+          "district": "CACHAR",
+          "urban_pressure_score": 3.005414983070611
+        },
+        {
+          "state": "ASSAM",
+          "district": "KAMRUP METRO",
+          "urban_pressure_score": 2.8430503496443773
+        },
+        {
+          "state": "BIHAR",
+          "district": "EAST CHAMPARAN",
+          "urban_pressure_score": 3.2423705075023648
+        },
+        {
+          "state": "BIHAR",
+          "district": "MADHUBANI",
+          "urban_pressure_score": 2.8758609790024616
+        },
+        {
+          "state": "BIHAR",
+          "district": "WEST CHAMPARAN",
+          "urban_pressure_score": 3.2666415523323615
+        },
+        {
+          "state": "CHANDIGARH",
+          "district": "CHANDIGARH",
+          "urban_pressure_score": 2.772588722239781
+        },
+        {
+          "state": "DELHI",
+          "district": "WEST DELHI",
+          "urban_pressure_score": 3.4620630481814336
+        },
+        {
+          "state": "GOA",
+          "district": "NORTH GOA",
+          "urban_pressure_score": 2.7192522280754585
+        },
+        {
+          "state": "GUJARAT",
+          "district": "AHMEDABAD",
+          "urban_pressure_score": 2.572867341573195
+        },
+        {
+          "state": "GUJARAT",
+          "district": "BANASKANTHA",
+          "urban_pressure_score": 2.6362386221468803
+        },
+        {
+          "state": "GUJARAT",
+          "district": "GANDHINAGAR",
+          "urban_pressure_score": 2.8631371623065425
+        },
+        {
+          "state": "GUJARAT",
+          "district": "MORBI",
+          "urban_pressure_score": 2.620000856189896
+        },
+        {
+          "state": "GUJARAT",
+          "district": "RAJKOT",
+          "urban_pressure_score": 3.205417630909354
+        },
+        {
+          "state": "GUJARAT",
+          "district": "SURAT",
+          "urban_pressure_score": 2.6909308995967587
+        },
+        {
+          "state": "JAMMU AND KASHMIR",
+          "district": "BARAMULA",
+          "urban_pressure_score": 2.9072930862987643
+        },
+        {
+          "state": "JHARKHAND",
+          "district": "DEOGHAR",
+          "urban_pressure_score": 3.2747258762791414
+        },
+        {
+          "state": "JHARKHAND",
+          "district": "EAST SINGHBHUM",
+          "urban_pressure_score": 2.5921195484973842
+        },
+        {
+          "state": "KERALA",
+          "district": "THRISSUR",
+          "urban_pressure_score": 2.682603940651818
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "BARWANI",
+          "urban_pressure_score": 3.455577484707091
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "BHIND",
+          "urban_pressure_score": 3.1382627562360037
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "CHHATARPUR",
+          "urban_pressure_score": 2.531949435817563
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "DHAR",
+          "urban_pressure_score": 2.746924588898135
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "INDORE",
+          "urban_pressure_score": 3.307193989745114
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "KHARGONE",
+          "urban_pressure_score": 2.9314283199342692
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "MORENA",
+          "urban_pressure_score": 3.4629610482749373
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "SAGAR",
+          "urban_pressure_score": 2.6087171032145813
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "district": "SHIVPURI",
+          "urban_pressure_score": 3.307193989745114
+        },
+        {
+          "state": "MANIPUR",
+          "district": "CHURACHANDPUR",
+          "urban_pressure_score": 3.4692021107762128
+        },
+        {
+          "state": "MEGHALAYA",
+          "district": "EAST KHASI HILLS",
+          "urban_pressure_score": 3.299421372487311
+        },
+        {
+          "state": "MIZORAM",
+          "district": "AIZAWL",
+          "urban_pressure_score": 2.5646336698298753
+        },
+        {
+          "state": "MIZORAM",
+          "district": "CHAMPHAI",
+          "urban_pressure_score": 2.851098584276645
+        },
+        {
+          "state": "NAGALAND",
+          "district": "MON",
+          "urban_pressure_score": 2.8269371061297117
+        },
+        {
+          "state": "ODISHA",
+          "district": "BALANGIR",
+          "urban_pressure_score": 2.9035345492734637
+        },
+        {
+          "state": "ODISHA",
+          "district": "JAJPUR",
+          "urban_pressure_score": 2.702278890945709
+        },
+        {
+          "state": "ODISHA",
+          "district": "KALAHANDI",
+          "urban_pressure_score": 3.1111845114541237
+        },
+        {
+          "state": "ODISHA",
+          "district": "KENDRAPARA",
+          "urban_pressure_score": 2.671800694736968
+        },
+        {
+          "state": "ODISHA",
+          "district": "KORAPUT",
+          "urban_pressure_score": 2.60941450318996
+        },
+        {
+          "state": "ODISHA",
+          "district": "NABARANGAPUR",
+          "urban_pressure_score": 2.8197490984112794
+        },
+        {
+          "state": "PUDUCHERRY",
+          "district": "PUDUCHERRY",
+          "urban_pressure_score": 2.726609685790384
+        },
+        {
+          "state": "RAJASTHAN",
+          "district": "SIROHI",
+          "urban_pressure_score": 2.726001425344442
+        },
+        {
+          "state": "SIKKIM",
+          "district": "EAST SIKKIM",
+          "urban_pressure_score": 2.932674137586854
+        },
+        {
+          "state": "TAMIL NADU",
+          "district": "ARIYALUR",
+          "urban_pressure_score": 3.090235893293083
+        },
+        {
+          "state": "TAMIL NADU",
+          "district": "KANCHEEPURAM",
+          "urban_pressure_score": 2.8166690372712826
+        },
+        {
+          "state": "TAMIL NADU",
+          "district": "TIRUVALLUR",
+          "urban_pressure_score": 2.6026601355039714
+        },
+        {
+          "state": "TELANGANA",
+          "district": "MEDCHAL-MALKAJGIRI",
+          "urban_pressure_score": 2.9979808811383513
+        },
+        {
+          "state": "TRIPURA",
+          "district": "KHOWAI",
+          "urban_pressure_score": 2.5553210402341904
+        },
+        {
+          "state": "TRIPURA",
+          "district": "WEST TRIPURA",
+          "urban_pressure_score": 2.7429585506695
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "ALIGARH",
+          "urban_pressure_score": 2.729089392286253
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "BAREILLY",
+          "urban_pressure_score": 3.4391963283677036
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "GAUTAM BUDDHA NAGAR",
+          "urban_pressure_score": 3.278765288735908
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "GHAZIABAD",
+          "urban_pressure_score": 2.755911430406264
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "LUCKNOW",
+          "urban_pressure_score": 2.9755695814017153
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "SHAHJAHANPUR",
+          "urban_pressure_score": 2.513418890226329
+        },
+        {
+          "state": "UTTAR PRADESH",
+          "district": "SITAPUR",
+          "urban_pressure_score": 2.6861999717284464
+        },
+        {
+          "state": "UTTARAKHAND",
+          "district": "NAINITAL",
+          "urban_pressure_score": 2.997285201580634
+        },
+        {
+          "state": "WEST BENGAL",
+          "district": "HOOGHLY",
+          "urban_pressure_score": 2.7559828329616924
+        },
+        {
+          "state": "WEST BENGAL",
+          "district": "JALPAIGURI",
+          "urban_pressure_score": 2.553637433659998
+        },
+        {
+          "state": "WEST BENGAL",
+          "district": "KOLKATA",
+          "urban_pressure_score": 3.1729522687163665
+        },
+        {
+          "state": "WEST BENGAL",
+          "district": "NADIA",
+          "urban_pressure_score": 3.4229565298712936
+        },
+        {
+          "state": "WEST BENGAL",
+          "district": "SOUTH 24 PARGANAS",
+          "urban_pressure_score": 2.5824653187773086
+        },
+        {
+          "state": "WEST BENGAL",
+          "district": "UTTAR DINAJPUR",
+          "urban_pressure_score": 2.866585592100321
+        }
+      ],
+      "threshold": 2.5,
+      "severity": "HIGH"
+    },
+    "RAPID_INFLOW": {
+      "count": 20,
+      "states": [
+        {
+          "state": "ANDHRA PRADESH",
+          "net_flow_percentage": 20.16949152542373
+        },
+        {
+          "state": "CHANDIGARH",
+          "net_flow_percentage": 22.22222222222222
+        },
+        {
+          "state": "DADRA AND NAGAR HAVELI",
+          "net_flow_percentage": 50.0
+        },
+        {
+          "state": "DADRA AND NAGAR HAVELI AND DAMAN AND DIU",
+          "net_flow_percentage": 66.66666666666666
+        },
+        {
+          "state": "GOA",
+          "net_flow_percentage": 15.131578947368421
+        },
+        {
+          "state": "GUJARAT",
+          "net_flow_percentage": 11.221779548472774
+        },
+        {
+          "state": "HIMACHAL PRADESH",
+          "net_flow_percentage": 14.37908496732026
+        },
+        {
+          "state": "JHARKHAND",
+          "net_flow_percentage": 16.261061946902654
+        },
+        {
+          "state": "KERALA",
+          "net_flow_percentage": 15.219976218787156
+        },
+        {
+          "state": "LADAKH",
+          "net_flow_percentage": 11.11111111111111
+        },
+        {
+          "state": "MADHYA PRADESH",
+          "net_flow_percentage": 11.32184572684168
+        },
+        {
+          "state": "MANIPUR",
+          "net_flow_percentage": 14.743589743589745
+        },
+        {
+          "state": "ODISHA",
+          "net_flow_percentage": 22.07977207977208
+        },
+        {
+          "state": "PUDUCHERRY",
+          "net_flow_percentage": 36.36363636363637
+        },
+        {
+          "state": "PUNJAB",
+          "net_flow_percentage": 16.984258492129246
+        },
+        {
+          "state": "SIKKIM",
+          "net_flow_percentage": 29.82456140350877
+        },
+        {
+          "state": "TAMIL NADU",
+          "net_flow_percentage": 30.635245901639347
+        },
+        {
+          "state": "TELANGANA",
+          "net_flow_percentage": 13.047530288909599
+        },
+        {
+          "state": "TRIPURA",
+          "net_flow_percentage": 11.76470588235294
+        },
+        {
+          "state": "WEST BENGAL",
+          "net_flow_percentage": 64.88342671245255
+        }
+      ],
+      "threshold": "10%",
+      "severity": "HIGH"
+    },
+    "RAPID_OUTFLOW": {
+      "count": 0,
+      "states": [],
+      "threshold": "-10%",
+      "severity": "HIGH"
+    }
+  }
+}
